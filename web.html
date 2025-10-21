@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website Page</title>
+    <style>
+        body  {
+            background-color: lavender;
+        }
+
+        h1 {
+            
+        color: brown;
+    }
+
+    p {
+        color: blueviolet;
+    }
+    </style>
+</head>
+<body>
+
+    <h1> WELCOME TO MY FIRST WEBSITE PAGE</h1>
+
+    <p> Im learning how to use headings, paragraphs, and links!</p>
+
+    <p><a href="https://leafletjs.com/">Visit leafletjs!</a></p>
+    <p><a href="https://ar.inspiredpencil.com/pictures-2023/sacred-heart-of-mary">Visit Sacred Heart of Mary!</a></p>
+    
+    <script>
+        function changeText() {
+            const heading = document.querySelector("h1");
+            heading.textContent = "You clicked the heading!";
+            heading.style.color = "red";
+        }
+
+        document.querySelector("h1").addEventListener("click", changeText);
+    </script>
+
+</body>
+</html>
